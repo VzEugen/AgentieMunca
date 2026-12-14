@@ -1,0 +1,22 @@
+<resources>
+    <style name="AppDialogTheme" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">#313244</item>
+        <item name="android:colorAccent">#94E2D5</item>
+        <item name="android:textColorPrimary">#CDD6F4</item>
+        <item name="android:textColorSecondary">#A6ADC8</item>
+    </style>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#94E2D5</item>
+        <item name="android:windowBackground">#1E1E2E</item>
+        <item name="android:statusBarColor">#181825</item>
+        <item name="android:navigationBarColor">#181825</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#CDD6F4</item>
+        <item name="android:textColorSecondary">#A6ADC8</item>
+        <item name="android:alertDialogTheme">@style/AppDialogTheme</item>
+        <item name="android:timePickerDialogTheme">@style/AppDialogTheme</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
